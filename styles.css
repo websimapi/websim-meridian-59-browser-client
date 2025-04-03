@@ -3,25 +3,118 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  height: 100vh;
+  /* justify-content: center; */ 
+  min-height: 100vh;
   margin: 0;
+  padding: 20px; 
   background-color: #f0f0f0;
 }
 
 h1 {
   color: #333;
+  margin-bottom: 20px;
+}
+
+h2 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #444;
 }
 
 p {
   color: #666;
+  line-height: 1.5;
 }
+
+#asset-loader, #game-area {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    width: 90%;
+    max-width: 800px;
+    text-align: center; 
+}
+
+#asset-loader p {
+    margin-bottom: 15px;
+}
+
+#fileInput {
+    display: block;
+    margin: 15px auto; 
+}
+
+#loadButton {
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+#loadButton:hover {
+    background-color: #0056b3;
+}
+
+#fileList {
+    text-align: left; 
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #f9f9f9;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    max-height: 150px; 
+    overflow-y: auto; 
+}
+
+#fileList h3 {
+    margin-top: 0;
+    margin-bottom: 5px;
+    font-size: 1em;
+    color: #555;
+}
+
+#fileList ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#fileList li {
+    font-size: 0.9em;
+    color: #333;
+    padding: 3px 0;
+    border-bottom: 1px dashed #eee;
+}
+#fileList li:last-child {
+    border-bottom: none;
+}
+
+
+#loadingStatus {
+    margin-top: 10px;
+    font-style: italic;
+    color: #888;
+}
+
 
 #gameCanvas {
   border: 1px solid black;
-  background-color: white;
-  /* Add placeholder dimensions */
+  background-color: #DDDDDD; 
   width: 800px; 
-  height: 600px;
+  height: 600px; 
+  max-width: 100%; 
+  display: block; 
+  margin: 0 auto; 
 }
 
+#game-area p {
+    font-size: 0.9em;
+    color: #777;
+    margin-top: 10px;
+}

@@ -6,8 +6,30 @@
 </head>
 <body>
   <h1>Meridian 59 Browser Client</h1>
-  <p>Loading game assets...</p>
-  <canvas id="gameCanvas"></canvas>
+
+  <div id="asset-loader">
+    <h2>Load Game Assets</h2>
+    <p>
+      Select the necessary Meridian 59 game files (e.g., .roo, .bof, .rsp).
+      <br>
+      <em>Note: This tool does not parse the files yet, it only lists them. Actual Meridian 59 files are required. This system cannot create them.</em>
+    </p>
+    <input type="file" id="fileInput" multiple accept=".roo,.bof,.rsp,.gam,.blk">
+    <button id="loadButton">Load Selected Files</button>
+    <div id="fileList">
+      <h3>Selected Files:</h3>
+      <ul></ul>
+    </div>
+     <p id="loadingStatus">Status: Waiting for file selection...</p>
+  </div>
+
+
+  <div id="game-area">
+      <h2>Game View</h2>
+      <canvas id="gameCanvas"></canvas>
+       <p><em>Game rendering will appear here once assets are loaded and parsed.</em></p>
+  </div>
+
   <script type="module" src="main.js"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
 </body>
